@@ -33,6 +33,43 @@ export type Project = {
 
 export const projects: Project[] = [
   {
+    slug: "identity-access-management",
+    title: "Identity & Access Management",
+    tagline: "Sign-in, authorization and user admin for a multi-tenant CRM",
+    year: "2026",
+    category: "Enterprise",
+    role: "Engineer · IAM team",
+    context: "SAP Labs India · SAP CX (CXM)",
+    confidential: true,
+    featured: true,
+    summary:
+      "The identity and access layer of the multi-tenant CRM platform behind SAP Sales Cloud and SAP Service Cloud: authentication and its audit trail, rate limiting, authorization scope, and the admin console that manages users and roles.",
+    problem:
+      "IAM sits on every request path, so small inaccuracies compound: token refreshes surfacing as new logins in the security audit trail, rate-limited clients given no hint of when to retry, authorization recalculated for events that changed nothing, and admin lists that blanked out past the search engine's result window.",
+    approach: [
+      "Suppressed security-audit login events on silent refresh-token exchanges with a per-request flag the login path checks before auditing, so interactive sign-ins are still recorded exactly as before.",
+      "Made 429s from the authentication rate limiter actionable: a standard Retry-After header derived from the limiter's reset window, plus a header naming which limiter tripped.",
+      "Short-circuited organisation-update events whose before and after images are identical, removing authorization-scope recalculations that did no work.",
+      "Made the global user ID immutable once set — the backend drops attempted changes, the admin UI disables the field and the UI metadata marks it read-only — defence in depth rather than a single check.",
+      "Designed a deep-pagination fallback for the user list, role list and role-picker modal: paging is clamped inside Elasticsearch's 10,000-result window and users land on a refine-your-search state instead of a failed request (in review).",
+    ],
+    metrics: [
+      { value: "6", label: "PRs merged" },
+      { value: "5", label: "PRs in review" },
+      { value: "4", label: "Modules touched" },
+      { value: "10k", label: "Result window handled" },
+    ],
+    stack: [
+      "Java",
+      "Spring",
+      "gRPC",
+      "Elasticsearch",
+      "Angular",
+      "NgRx",
+      "TypeScript",
+    ],
+  },
+  {
     slug: "scheduling-solutions",
     title: "Scheduling Solutions",
     tagline:

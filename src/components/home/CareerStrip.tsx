@@ -12,8 +12,9 @@ export const CareerStrip = () => (
       title="Three rotations,"
       emphasis="one throughline"
     >
-      Frontend architecture, then data-platform services, now owning a backend
-      microservice and the pipelines that ship it.
+      Frontend architecture, then data-platform services, then owning a backend
+      microservice and the pipelines that ship it — and since October 2026,
+      full-time on identity and access management.
     </SectionHeading>
 
     <RevealGroup className="mt-16 space-y-px overflow-hidden rounded-2xl border border-line bg-line">

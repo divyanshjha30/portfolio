@@ -10,12 +10,12 @@ import { useSEO } from "../lib/seo";
 export const About = () => {
   useSEO(
     "About — Divyansh Jha",
-    "Software engineer at SAP Labs India. Java, Spring Boot, microservices, SAP BTP, RAG systems — and a background in film making.",
+    "Software engineer at SAP Labs India on Identity & Access Management for SAP's CX cloud. Java, Spring Boot, microservices, SAP BTP, RAG systems — and a background in film making.",
   );
 
   const glance = [
     { label: "Based in", value: profile.location },
-    { label: "Currently", value: `${profile.role}, ${profile.company}` },
+    { label: "Currently", value: `${profile.title}, ${profile.company}` },
     { label: "Team", value: profile.team },
     {
       label: "Studying",

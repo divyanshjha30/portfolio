@@ -18,6 +18,7 @@ export const skillGroups: SkillGroup[] = [
       "Spring Data JPA",
       "Spring Security",
       "REST APIs",
+      "gRPC",
       "Server-Sent Events",
       "Node.js / Express",
       "FastAPI",
@@ -42,6 +43,7 @@ export const skillGroups: SkillGroup[] = [
     items: [
       "SAP HANA (JPA + raw JDBC)",
       "PostgreSQL",
+      "Elasticsearch",
       "Row-level security",
       "Supabase",
       "MongoDB",
@@ -78,7 +80,10 @@ export const skillGroups: SkillGroup[] = [
     title: "Security",
     note: "Auth, transport and the scanners that catch me",
     items: [
+      "Identity & access management",
       "OAuth2 / JWT",
+      "Security audit logging",
+      "Rate limiting",
       "XSUAA",
       "mTLS",
       "CodeQL SAST",
@@ -92,6 +97,7 @@ export const skillGroups: SkillGroup[] = [
     items: [
       "React 18 / 19",
       "TypeScript",
+      "Angular & NgRx",
       "SAPUI5 & Fiori",
       "Tailwind CSS",
       "Framer Motion",

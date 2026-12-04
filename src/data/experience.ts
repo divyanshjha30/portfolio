@@ -15,14 +15,42 @@ export type Role = {
 
 export const roles: Role[] = [
   {
+    id: "sap-fte-iam",
+    company: "SAP Labs India",
+    companyNote: "Full-time",
+    title: "Application Engineering Associate",
+    team: "Identity & Access Management — CXM (SAP Sales & Service Cloud)",
+    location: "Bangalore, India",
+    start: "Oct 2026",
+    end: "Present",
+    current: true,
+    summary:
+      "Full-time on the Identity & Access Management team of SAP's multi-tenant CX platform — the layer behind SAP Sales Cloud and SAP Service Cloud that decides who can sign in and what they can do.",
+    highlights: [
+      "Stopped silent refresh-token exchanges from being recorded as fresh sign-ins in the security audit trail, so audit events reflect real logins only — without touching the interactive login paths.",
+      "Made the authentication rate limiter's 429 responses actionable: a standard Retry-After header plus a header naming the limiter, so clients back off correctly instead of retrying blind.",
+      "Cut redundant authorization-scope recalculation on the asynchronous event path by short-circuiting organisation updates whose before and after images are identical.",
+      "Made the global user ID immutable once set, enforced in depth across the backend update path, the Angular admin console and its UI metadata — and quietened delegated-access debug logging that was flooding production.",
+      "In review: a deep-pagination fallback that keeps user and role lists inside Elasticsearch's 10,000-result window with a refine-your-search state instead of a blank page, search terms sent as typed per platform guidance, readable role names in change-project events, and keyboard fixes in the add-user and add-role popovers.",
+    ],
+    stack: [
+      "Java",
+      "Spring",
+      "gRPC",
+      "Elasticsearch",
+      "Angular",
+      "NgRx",
+      "TypeScript",
+    ],
+  },
+  {
     id: "sap-r3",
     company: "SAP Labs India",
     title: "Software Engineer · Scholar@SAP",
     team: "i-ScOper 3.0 — S/4HANA Test Engineering",
     location: "Bangalore, India",
     start: "Jan 2026",
-    end: "Present",
-    current: true,
+    end: "Oct 2026",
     summary:
       "Sole owner of a scheduling microservice inside a nine-service S/4HANA test-orchestration platform, plus the CI/CD estate that ships it.",
     highlights: [

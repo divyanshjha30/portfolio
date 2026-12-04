@@ -9,7 +9,7 @@ export const SelectedWork = () => (
       index="01"
       eyebrow="Selected work"
       title="Systems I own"
-      emphasis="end to end"
+      emphasis="and harden"
     >
       A mix of enterprise platform work at SAP and products I built alone.
       Client work is described without internal links or hostnames.

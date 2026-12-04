@@ -9,7 +9,7 @@ import { useSEO } from "../lib/seo";
 export const Experience = () => {
   useSEO(
     "Experience — Divyansh Jha",
-    "Software engineer at SAP Labs India across three rotations: i-ScOper S/4HANA Test Engineering, Cloud ALM NG-DCI, and platform CI/CD.",
+    "Software engineer at SAP Labs India — full-time on Identity & Access Management for SAP's CX cloud since October 2026, after Scholar@SAP rotations across S/4HANA test engineering, Cloud ALM NG-DCI and platform CI/CD.",
   );
 
   const timelineRef = useRef<HTMLDivElement>(null);
@@ -29,7 +29,7 @@ export const Experience = () => {
         eyebrow="Experience — 2023 to now"
         title="Two years of"
         emphasis="shipping in production"
-        lead="I joined SAP Labs on the Scholar@SAP programme and have rotated through frontend architecture, data-platform services, and now backend ownership. Each rotation added a layer: how things look, how data moves, and how any of it reaches production safely."
+        lead="I joined SAP Labs on the Scholar@SAP programme, rotated through frontend architecture, data-platform services and backend ownership, then went full-time on Identity & Access Management for SAP's CX cloud in October 2026. Each step added a layer: how things look, how data moves, how any of it reaches production safely — and now, who is allowed to do what."
       />
 
       <section className="shell">

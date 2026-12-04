@@ -10,7 +10,7 @@ import { useSEO } from "../lib/seo";
 export const Home = () => {
   useSEO(
     "Divyansh Jha — Software Engineer",
-    "Software engineer at SAP Labs India building enterprise-grade distributed systems in Java, Spring Boot and microservices on SAP BTP Cloud Foundry.",
+    "Software engineer at SAP Labs India on identity and access management for SAP's CX cloud, building enterprise-grade distributed systems in Java, Spring Boot and microservices.",
   );
 
   return (
